@@ -1,0 +1,13 @@
+"""BrightDate epoch and unit constants (spec §2, aligned with @brightchain/brightdate)."""
+
+# J2000.0 UTC label: 2000-01-01T11:58:55.816Z → BrightDate 0 (spec §2.2).
+J2000_UNIX_MS = 946_727_935_816
+J2000_UTC_UNIX_MS = J2000_UNIX_MS  # npm: J2000_UTC_UNIX_MS / J2000_UNIX_MS_UTC
+
+J2000_UNIX_SECONDS = J2000_UNIX_MS / 1000.0
+J2000_TAI_UNIX_S = 946_727_967.816
+J2000_TT_UNIX_S = 946_728_000.0
+
+SECONDS_PER_BD = 86_400.0
+SECONDS_PER_MD = 86.4
+MS_PER_BD = 86_400_000

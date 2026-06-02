@@ -1,0 +1,36 @@
+[project]
+name = "brightdate"
+version = "0.1.0"
+description = "BrightDate — decimal-SI days since J2000.0 (Python reference slice)"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "Digital Defiance" }]
+keywords = ["brightdate", "time", "j2000", "tai", "astronomy"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Astronomy",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://brightdate.org"
+Documentation = "https://github.brightdate.org/docs/papers/brightdate-specification"
+Repository = "https://github.com/Digital-Defiance/brightdate-python"
+"npm reference" = "https://www.npmjs.com/package/@brightchain/brightdate"
+
+[project.optional-dependencies]
+dev = ["build>=1.0", "pytest>=8.0", "twine>=5.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
